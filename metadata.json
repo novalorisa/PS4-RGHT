@@ -1,0 +1,8 @@
+
+{
+  "name": "PlayStation Portable Rental Monitor",
+  "description": "A side-hustle management tool for tracking portable PS4 rental units, monitoring status, earnings, and locations in real-time.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
